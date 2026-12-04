@@ -1,0 +1,29 @@
+{
+  "version": "2.6.2",
+  "release_version": "0.1",
+  "released_at": "2026-12-04",
+  "summary": {
+    "title": "451Cyber System Threat Model",
+    "owner": "wisa",
+    "description": "451Cyber operates a hybrid cloud, on-premises and SaaS environment supporting office staff, field consultants, clients and external partners. The system includes centralized identity management, managed endpoints, business applications, secure client data storage, network segmentation, security monitoring and AI-powered services. It uses Microsoft Entra ID, Microsoft 365, Azure, Dynamics 365, Fortinet infrastructure and controlled AI services to protect sensitive client, financial and employee information. This threat model identifies security threats across system components, data flows and trust boundaries.",
+    "id": 0
+  },
+  "detail": {
+    "contributors": [],
+    "diagrams": [
+      {
+        "id": 0,
+        "title": "451Cyber Hybrid Architecture DFD",
+        "diagramType": "STRIDE",
+        "placeholder": "New STRIDE diagram description",
+        "thumbnail": "./public/content/images/thumbnail.stride.jpg",
+        "version": "2.6.2",
+        "cells": [],
+        "description": "Data flow diagram of 451Cyber's proposed hybrid cloud, on-premises and SaaS architecture. It identifies external entities, processes, data stores, information flows and trust boundaries to support systematic STRIDE threat identification."
+      }
+    ],
+    "diagramTop": 1,
+    "reviewer": "",
+    "threatTop": 0
+  }
+}
